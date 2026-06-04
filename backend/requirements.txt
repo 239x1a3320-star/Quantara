@@ -1,0 +1,25 @@
+# Quantara AI — Python 3.11 compatible dependencies
+
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Pydantic + Email validation support
+pydantic[email]==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+
+# Auth
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+python-multipart==0.0.20
+
+# Database
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# HTTP client
+httpx==0.28.1
+
+# Utils
+python-dotenv==1.0.1
